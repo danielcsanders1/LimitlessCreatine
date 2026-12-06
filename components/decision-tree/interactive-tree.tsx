@@ -83,7 +83,7 @@ export function InteractiveTree() {
             </div>
             <div>
               <h1 className="font-display font-bold text-base tracking-tight text-foreground">Launch Decision Tree</h1>
-              <p className="text-xs text-muted-foreground">Gwella / DCStartup · Gummy Product Roadmap</p>
+              <p className="text-xs text-muted-foreground">MPLimitless X · Gummy Product Roadmap</p>
             </div>
           </div>
           <div className="flex items-center gap-2">
